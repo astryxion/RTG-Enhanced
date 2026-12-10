@@ -1,0 +1,16 @@
+[
+    {
+        "modid": "${modId}",
+        "name": "${modName}",
+        "description": "A performance overhaul for RTG 1.7.10, improving chunk generation, decoration, and exploration smoothness while preserving the original terrain.",
+        "version": "${modVersion}",
+        "mcversion": "${minecraftVersion}",
+        "url": "https://github.com/astryxion/RTG-Enhanced",
+        "updateUrl": "",
+        "authorList": ["Astryxion"],
+        "credits": "Forked from RTG by Team RTG. Forked from RWG by ted80. OpenSimplex Noise by KdotJPG.",
+        "logoFile": "assets/rtg/logo.png",
+        "screenshots": [],
+        "dependencies": ["archaicfix"]
+    }
+]

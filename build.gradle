@@ -1,0 +1,13 @@
+plugins {
+    id 'com.gtnewhorizons.gtnhconvention'
+}
+
+project.ext.modVersion = '1.0.0'
+
+// src/api holds compile-only stubs for optional mods, not a published API.
+sourceSets.named('api') {
+    java.setSrcDirs([])
+    resources.setSrcDirs([])
+}
+sourceSets.main.java.srcDir 'src/api/java'
+sourceSets.main.resources.srcDir 'src/api/resources'
